@@ -1,16 +1,44 @@
-## Hi there 👋
+# Hi, I'm Muhammad Saad
 
-<!--
-**Nobody243/Nobody243** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+IT undergraduate at Bahria University, Islamabad, building full-stack apps and exploring AI/ML systems.
 
-Here are some ideas to get you started:
+- Currently working on **Aero-Grid**, **FOLIO**, and **ClashChat**
+- Learning more about AI-driven systems and real-time data pipelines
+- Interned at New Web Order, Rawalpindi — React, Next.js, Tailwind, Supabase
+- Reach me on [LinkedIn](https://www.linkedin.com/in/muhammad-saad-2911702a3)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### Featured Projects
+
+**[Aero-Grid](https://github.com/Nobody243/aero-grid)**
+Drone routing engine demonstrating A*, Genetic Algorithm, Weather Classification, and Q-Learning — built with Python, FastAPI, Next.js, and React Three Fiber.
+
+**[FOLIO](https://github.com/Nobody243/folio)**
+Real-time clothing search aggregator that scrapes 100+ brands, streams data through Kafka, cleans it with Spark Structured Streaming, and serves it via FastAPI + React.
+
+**[ClashChat](https://github.com/Nobody243/ClashChat)**
+Flutter mobile app featuring an asynchronous AI debate engine via the Groq API, with Firebase Auth and real-time Firestore performance analytics.
+
+---
+
+### Tech Stack
+
+**Languages:** TypeScript, Python, Dart, JavaScript
+
+**Web:** React, Next.js, Tailwind CSS
+
+**Mobile:** Flutter
+
+**Backend & Databases:** FastAPI, Supabase, Firebase, SQLite, Kafka, Spark
+
+**AI/ML:** Q-Learning, Genetic Algorithms, Weather Classification, LLM APIs (Groq)
+
+**Platforms & Tools:** Git, GitHub Actions, VS Code
+
+---
+
+### GitHub Stats
+
+<img src="https://github-readme-stats.vercel.app/api?username=Nobody243&show_icons=true&theme=dark" alt="Saad's GitHub stats" height="165"/>
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=Nobody243&theme=dark" alt="Saad's GitHub streak" height="165"/>
