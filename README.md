@@ -1,17 +1,24 @@
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com/?font=Fira+Code&size=28&pause=1000&color=FFFFFF&center=true&vCenter=true&width=440&lines=Muhammad+Saad;Developer;Cybersecurity+Enthusiast)](https://git.io/typing-svg)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=28&pause=1000&color=FFFFFF&center=true&vCenter=true&width=440&lines=Muhammad+Saad;Developer;Cybersecurity+Enthusiast">
+  <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=28&pause=1000&color=000000&center=true&vCenter=true&width=440&lines=Muhammad+Saad;Developer;Cybersecurity+Enthusiast">
+  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=28&pause=1000&color=000000&center=true&vCenter=true&width=440&lines=Muhammad+Saad;Developer;Cybersecurity+Enthusiast" alt="Typing SVG">
+</picture>
 
-IT undergraduate at Bahria University, Islamabad — building full-stack apps and exploring AI/ML systems.
+<sub>IT undergraduate at Bahria University, Islamabad — building full-stack apps and exploring AI/ML systems.</sub>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/muhammad-saad-2911702a3)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/Nobody243)
 
 </div>
 
 <br>
 
+<div align="center">
+
 ## About
+
+</div>
 
 - Currently working on **Aero-Grid**, **FOLIO**, and **ClashChat**
 - Learning more about AI-driven systems and real-time data pipelines
@@ -19,7 +26,11 @@ IT undergraduate at Bahria University, Islamabad — building full-stack apps an
 
 <br>
 
+<div align="center">
+
 ## Featured Projects
+
+</div>
 
 <table>
 <tr>
@@ -38,6 +49,8 @@ Drone routing engine demonstrating A*, Genetic Algorithm, Weather Classification
 
 Real-time clothing search aggregator that scrapes 100+ brands, streams data through Kafka, cleans it with Spark Structured Streaming, and serves it via FastAPI + React.
 
+<br>
+
 **[ClashChat](https://github.com/Nobody243/ClashChat)**
 
 Flutter mobile app featuring an asynchronous AI debate engine via the Groq API, with Firebase Auth and real-time Firestore performance analytics.
@@ -48,7 +61,13 @@ Flutter mobile app featuring an asynchronous AI debate engine via the Groq API, 
 
 <br>
 
+<div align="center">
+
 ## Tech Stack
+
+</div>
+
+<div align="center">
 
 <table>
 <tr>
@@ -74,6 +93,8 @@ Flutter mobile app featuring an asynchronous AI debate engine via the Groq API, 
 </table>
 
 <sub>AI/ML: Q-Learning · Genetic Algorithms · Weather Classification · LLM APIs (Groq)</sub>
+
+</div>
 
 <br>
 
