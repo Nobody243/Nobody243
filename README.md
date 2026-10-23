@@ -62,42 +62,5 @@ Flutter mobile app featuring an asynchronous AI debate engine via the Groq API, 
 <br>
 
 <div align="center">
-
-## Tech Stack
-
-</div>
-
-<div align="center">
-
-<table>
-<tr>
-<td><b>Languages</b></td>
-<td><img src="https://skillicons.dev/icons?i=ts,py,dart,js" /></td>
-</tr>
-<tr>
-<td><b>Web</b></td>
-<td><img src="https://skillicons.dev/icons?i=react,nextjs,tailwind" /></td>
-</tr>
-<tr>
-<td><b>Mobile</b></td>
-<td><img src="https://skillicons.dev/icons?i=flutter" /></td>
-</tr>
-<tr>
-<td><b>Backend & Databases</b></td>
-<td><img src="https://skillicons.dev/icons?i=fastapi,supabase,firebase,sqlite,kafka,spark" /></td>
-</tr>
-<tr>
-<td><b>Platforms & Tools</b></td>
-<td><img src="https://skillicons.dev/icons?i=git,githubactions,vscode" /></td>
-</tr>
-</table>
-
-<sub>AI/ML: Q-Learning · Genetic Algorithms · Weather Classification · LLM APIs (Groq)</sub>
-
-</div>
-
-<br>
-
-<div align="center">
 <sub>Thanks for stopping by</sub>
 </div>
