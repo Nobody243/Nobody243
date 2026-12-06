@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/header.svg" width="100%" alt="Terminal animation: the name cycles through Muhammad Saad, Developer and Cybersecurity Focused. Focus: cybersecurity. Base: Bahria University, Islamabad.">
+<img src="assets/header.svg" width="100%" alt="Terminal animation: the name cycles between Muhammad Saad and Developer. Focus: cybersecurity. Base: Bahria University, Islamabad.">
 
 IT undergraduate at Bahria University, Islamabad, working toward blue-team security:<br>writing detections, testing them against simulated attacks, and running incidents end to end.
 
